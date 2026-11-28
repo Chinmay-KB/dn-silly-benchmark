@@ -33,3 +33,7 @@ All runs were on an iPhone 12 (60 Hz), release build.
 | MISSED | Frames the display wanted and the app did not deliver |
 
 Every half second the app also logs a CSV line: `[bench] t_s,balls,fps,cpu_pct,rss_mb,missed_total,refresh_hz`. A release build does not print it to the `dn run` console. On iOS, read it with `idevicesyslog -u <udid> | grep '\[bench\]'`; on Android, use `adb logcat | grep '\[bench\]'`.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
